@@ -49,7 +49,7 @@ Only inside the project you are working in. All of it is readable and can be com
 
 - Blocking matches the start of each command in a line, so a command hidden inside a script or `bash -c` is not seen.
 - Deciding whether a message holds a rule rests on keywords plus Claude's judgement.
-- Built on Windows; the tests have not yet been run on macOS or Linux.
+- The tests and `./check` run on Linux and macOS, with Node 18 and 22, on every push (GitHub Actions). Live Claude sessions were tried on Windows only.
 
 ## Development
 
