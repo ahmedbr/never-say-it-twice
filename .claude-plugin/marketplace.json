@@ -1,11 +1,13 @@
 {
   "name": "never-say-it-twice",
-  "owner": { "name": "Your name" },
+  "owner": {
+    "name": "Ahmet Birim"
+  },
   "plugins": [
     {
       "name": "never-say-it-twice",
       "source": "./solution",
-      "description": "My entry for the Never say it twice challenge."
+      "description": "Project memory: keeps what was agreed and why, ends stale rules, and blocks rules that keep getting broken."
     }
   ]
 }

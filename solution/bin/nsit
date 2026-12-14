@@ -1,0 +1,10 @@
+#!/usr/bin/env node
+'use strict';
+const { run } = require('../lib/cli');
+
+try {
+  process.exitCode = run(process.argv.slice(2));
+} catch (e) {
+  process.stderr.write(`nsit: ${e.message}\n`);
+  process.exitCode = 1;
+}
